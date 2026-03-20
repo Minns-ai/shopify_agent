@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+
+# Rust/WASM build artifacts
+wasm/target/
+
+# OS
+.DS_Store
+Thumbs.db
